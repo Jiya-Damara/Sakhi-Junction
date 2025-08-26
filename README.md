@@ -130,7 +130,7 @@ she-codes/ <br>
 
 ## 🛠️ Installation
 
-- git clone https://github.com/Deepshikha1211/SakhiJunction <br>
+- git clone https://github.com/Jiya-Damara/Sakhi-Junction <br>
 - cd she-codes <br>
 - npm install <br>
 - npm run dev <br>
